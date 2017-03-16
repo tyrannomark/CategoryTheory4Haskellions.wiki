@@ -1,5 +1,0 @@
-This project develops presentables and code for conveying and exploring category-theoretic (CTic) notions within Haskell. A difference from other work is that we are not solely concerned with characterising Haskell programming within the terminology of Category Theory (CT). What we hope to do is use Haskell to compute constructions operations which are defined in purely CTic ways - such as products, coproducts, limits, monoids, groups, adjoints, etc. - for mathematical exploration, not just as tools for implementing algorithms.
-
-Perhaps the easiest way to see the difference is that our code lets us define and use arbitrary categories, and we use these. If we were talking about the semantics of Haskell (minus *undefined*), we would only discuss one category, namely **Hask**.
-
-This work is built on the shoulders of many giants. See our attribution page for references/links.
