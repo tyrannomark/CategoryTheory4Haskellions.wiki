@@ -14,4 +14,4 @@ Programming](http://www1.eafit.edu.co/asr/pubs/others/cain-screen.pdf) by Juan P
 * [This blog post](https://dekudekuplex.wordpress.com/2009/01/16/learning-haskell-through-category-theory-and-adventuring-in-category-land-like-flatterland-only-about-categories/) contains a useful set of links to other work on CT and Haskell
 * [Hask is not a category](http://math.andrej.com/2016/08/06/hask-is-not-a-category/) by Andrej Bauer. His objections to Hask seem to be easily dealt with by Haskell wiki article:
 * The Haskell wiki article on [Hask](https://wiki.haskell.org/Hask), and the very relevant article on [Bottom](https://wiki.haskell.org/Bottom)
-* And (from the lecturer I had in Mathematics at Sydney): Walters, Robert Frank Carslaw. *Categories and computer science*. Cambridge University Press, 1991.
+* And some pre-Haskell work: Walters, Robert Frank Carslaw. *Categories and computer science*. Cambridge University Press, 1991.
