@@ -1,5 +1,3 @@
-# References
-
 (*CT* abbreviates *Category Theory*, *CTic* abbreviates *category-theoretic*)
 
 * [Wikibook on Haskell and CT](https://en.wikibooks.org/wiki/Haskell/Category_theory) - good start
