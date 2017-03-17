@@ -13,3 +13,7 @@ Programming](http://www1.eafit.edu.co/asr/pubs/others/cain-screen.pdf) by Juan P
 * [Hask is not a category](http://math.andrej.com/2016/08/06/hask-is-not-a-category/) by Andrej Bauer. His objections to Hask seem to be easily dealt with by Haskell wiki article:
 * The Haskell wiki article on [Hask](https://wiki.haskell.org/Hask), and the very relevant article on [Bottom](https://wiki.haskell.org/Bottom)
 * And some pre-Haskell work: Walters, Robert Frank Carslaw. *Categories and computer science*. Cambridge University Press, 1991.
+
+Various attempts at explaining monads (links from the University of Glasgow’s MOOC on Haskell):
+* [The Midnight Monad: a journey to enlightenment](http://www.lambdacat.com/the-midnight-monad-a-journey-to-enlightenment/)
+* [You could have invented monads! (And maybe you already have)](http://blog.sigfpe.com/2006/08/you-could-have-invented-monads-and.html)
